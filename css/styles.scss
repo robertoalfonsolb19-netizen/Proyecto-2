@@ -1,0 +1,178 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    background: #111013;
+    min-height: 100vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    position: relative;
+    .card{
+        background-color: rgb(46, 44, 44);
+        width: 320px;
+        height: 450px;
+        position: relative;
+        border-radius: 20px;
+        overflow: hidden;
+        &::before{
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: #cb9641;
+            clip-path: circle(150px at 80% 20%);
+            transition: 0.5s ease-in-out;
+        }
+
+        &:hover {
+    .imgbx {
+        top: calc(50% - 10px);
+        transform: translateY(-30%);
+    }
+            .contentbx{
+                height: 210px;
+                .Pack{
+                    opacity: 1;
+                    visibility: visible;
+                    transition-delay: 0.5s;
+                }
+                .Tamaños{
+                    opacity: 1;
+                    visibility: visible;
+                    transition-delay: 0.6s;
+                }
+                a{
+                    opacity: 1;
+                    visibility: translateY(0px);
+                    transition-delay: 0.75s;
+
+                }
+            }
+            &::before{
+                clip-path: circle(300px at 80% -20%);
+            }
+        }
+
+        &::after{
+            content: "Pantene";
+            position: absolute;
+            top: 30%;
+            left: -20%;
+            font-size: 12em;
+            color: rgba(255,255,255,0.02);
+            font-weight: 800;
+            font-style: italic;
+            z-index: 1;
+        }
+
+
+        .imgbx{
+            position: absolute;
+            top: 50%;
+            width: 100%;
+            height: 200px;
+            z-index: 1000;
+            transition: 0.5s;
+            transform: translateY(-50);
+            img{
+                position: absolute;
+                top: -15%;
+                left: 50%;
+                width: 270px;
+                height: 240px;
+                transform: translate(-50%,-50%) rotate(10deg);
+            }
+        }
+        .contentbx{
+            position:absolute;
+            bottom: 0;
+            width: 100%;
+            background: rgb(30, 28, 28);
+            height: 100px;
+            text-align: center;
+            transition: 1s;
+            z-index: 10;
+            h2{
+                font-weight: 600;
+                letter-spacing: 1px;
+                color: #fff;
+            }
+            .Pack, .Tamaños{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                padding: 8px 20px;
+                opacity: 1;
+                transition: 0.5s;
+                h3,h3{
+                    color: #fff;
+                    font-weight: 300;
+                    font-size: 14px;
+                    text-transform: uppercase;
+                    letter-spacing: 2px;
+                    margin-right: 10px;
+                }
+            }
+            .Pack span{
+                width: 260px;
+                height: 26px;
+                text-align:center;
+                line-height: 24px;
+                font-size: 14px;
+                display: inline-block;
+                color: #111;
+                background: #fff;
+                margin:0 5;
+                transition: 0.5s;
+                cursor: pointer;
+                &:hover{
+                    color:#111;
+                    background: #dc7928;
+                }
+            
+            }
+            .Tamaños span{
+                width: 20px;
+                height: 20px;
+                background: #f00;
+                border-radius: 50px;
+                margin:0 5px;
+                cursor: pointer;
+                &:nth-child(2){
+                    background: #9bdc28;
+                }
+                &:nth-child(3){
+                    background: #03a9f4;
+                }
+                &:nth-child(4){
+                    background: #e91e63;
+                }
+                
+            }
+            a{
+                display: inline-block;
+                padding: 10px 30px;
+                background: #cb9641;
+                border-radius: 4px;
+                margin-top: 10px;
+                text-decoration: none;
+                font-weight: 600;
+                color: #131313;
+                transform: translateY(50px);
+                transition: 0.5s;
+                opacity: 0;
+            }
+        }
+    }
+}
